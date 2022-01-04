@@ -5,7 +5,7 @@ James Langan- Tried to set up Revature email and learned about Github. Tomorrow-
 
 Michael Lee- Set-Up email and finished environment variables Learning about Github. Tomorrow- Intro to java Roadblock- Didn't get email from ITsupport to start making my email.
 
-Jacob Ramsey- Tried to set up Revature email and learned about Github. Tomorrow- Intro to java Roadblock- Didn't get email from ITsupport to start making my email.
+Jacob Ramsey- Tried to set up Revature email and learned about Github.  Getting flash cards to go over some of the material already covered. watch some videos on cmd prompt. Tomorrow- Intro to java Roadblock- Didn't get email from ITsupport to start making my email.
 
 Joshua Cho- Learned about Github. Tomorrow- Intro to java Roadblock- Didn't get email from ITsupport to start making my email.
 
