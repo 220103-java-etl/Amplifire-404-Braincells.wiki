@@ -1,4 +1,6 @@
 ## Week 1
+# Monday Standup
+No Standup 
 # Tuesday Standup
 
 James Langan- Tried to set up Revature email and learned about Github. Tomorrow- Intro to java Roadblock- Didn't get email from ITsupport to start making my email.
