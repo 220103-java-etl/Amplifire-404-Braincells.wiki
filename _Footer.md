@@ -23,7 +23,7 @@ Michael Lee-
 
 Jacob Ramsey-
 
-Joshua Cho-
+Joshua Cho- Learn about java today. Tomorrow- Further study Java and some OOP concepts. Roadblock- None at the moment.
 
 Colleen Lynch-
 
