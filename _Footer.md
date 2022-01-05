@@ -19,7 +19,8 @@ Twain Toussaint- Tried to set up Revature connect. Tomorrow- Intro to java Roadb
 
 James Langan-Today- Getting into the basics of Java. Tomorrow- learning more steps and commands of Java. Roadblock- still don't have access to Revature email. 
 
-Michael Lee-
+Michael Lee- Fixed Environment Variables and configuration on IntelliJ. Set up repositories and played around with command git. Tomorrow - catch up on review on git terms and command functions. Roadblock - Currently in between moves so have not had time to set up permanent working environment.
+
 
 Jacob Ramsey-Learn more Java commands and structure .Get more familiar with InelliJ IDE. Create more Flash cards and study after working hours. Roadblock- haven't created a Revature Connect. Tommorow- Will follow the agenda and study more.
 
