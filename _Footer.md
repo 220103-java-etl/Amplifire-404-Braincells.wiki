@@ -14,4 +14,18 @@ Joshua Cho- Learned about Github. Tomorrow- Intro to java Roadblock- Didn't get 
 Colleen Lynch- Tried to set up Revature email and learned about Github. Today- Reviewed onboarding access. Tomorrow- Intro to java Roadblock- None noted. 
 
 Twain Toussaint- Tried to set up Revature connect. Tomorrow- Intro to java Roadblock- Didn't get email for connect access.
+
+## Wednesday 
+
+James Langan-
+
+Michael Lee-
+
+Jacob Ramsey-
+
+Joshua Cho-
+
+Colleen Lynch-
+
+Twain Toussaint-
   
