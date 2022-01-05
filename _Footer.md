@@ -17,7 +17,7 @@ Twain Toussaint- Tried to set up Revature connect. Tomorrow- Intro to java Roadb
 
 ## Wednesday 
 
-James Langan-
+James Langan-Today- Getting into the basics of Java. Tomorrow- learning more steps and commands of Java. Roadblock- still don't have access to Revature email. 
 
 Michael Lee-
 
