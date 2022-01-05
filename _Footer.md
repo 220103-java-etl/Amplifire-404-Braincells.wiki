@@ -21,7 +21,7 @@ James Langan-Today- Getting into the basics of Java. Tomorrow- learning more ste
 
 Michael Lee-
 
-Jacob Ramsey-Learn more Java commands and structure Get more familiar with InelliJ IDE. Create more Flash cards and study after working hours. Roadblock- haven't created a Revature Connect. Tommorow- Will follow the agenda and study more.
+Jacob Ramsey-Learn more Java commands and structure .Get more familiar with InelliJ IDE. Create more Flash cards and study after working hours. Roadblock- haven't created a Revature Connect. Tommorow- Will follow the agenda and study more.
 
 
 Joshua Cho- Learn about java today. Tomorrow- Further study Java and some OOP concepts. Roadblock- None at the moment.
