@@ -25,7 +25,7 @@ Jacob Ramsey-
 
 Joshua Cho- Learn about java today. Tomorrow- Further study Java and some OOP concepts. Roadblock- None at the moment.
 
-Colleen Lynch-
+Colleen Lynch- Today we will learn more about JAVA, tomorrow we will learn more in depth JAVA. No noted barriers, jumping into studying information covered. 
 
 Twain Toussaint-
   
