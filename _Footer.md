@@ -29,4 +29,28 @@ Joshua Cho- Learn about java today. Tomorrow- Further study Java and some OOP co
 Colleen Lynch- Today we will learn more about JAVA, tomorrow we will learn more in depth JAVA. No noted barriers, jumping into studying information covered. 
 
 Twain Toussaint- Deeper dive into Java and explored IntelliJ more. No roadblocks
-  
+
+## Thursday
+James Langan-
+
+Michael Lee-
+
+Jacob Ramsey-
+
+Joshua Cho-
+
+Colleen Lynch-
+
+Twain Toussaint-
+## Friday 
+James Langan-
+
+Michael Lee-
+
+Jacob Ramsey-
+
+Joshua Cho-
+
+Colleen Lynch-
+
+Twain Toussaint- 
