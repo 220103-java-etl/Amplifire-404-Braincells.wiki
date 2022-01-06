@@ -36,7 +36,7 @@ James Langan-
 
 Michael Lee-
 
-Jacob Ramsey-
+Jacob Ramsey- Today- Learn more about Java, will study flash cards more, try some examples in InelliJ. Roadblock- Still no Revature connect. Tommorow- learn more OOP/Java concepts. 
 
 Joshua Cho-
 
