@@ -32,7 +32,7 @@ Colleen Lynch- Today we will learn more about JAVA, tomorrow we will learn more 
 Twain Toussaint- Deeper dive into Java and explored IntelliJ more. No roadblocks
 
 ## Thursday
-James Langan-
+James Langan-Today- We will be learning about Java and Git. Tomorrow- continue expanding on our knowledge of Java. Roadblock- have a little trouble understanding git.
 
 Michael Lee-
 
