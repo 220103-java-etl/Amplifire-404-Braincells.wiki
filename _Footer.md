@@ -38,7 +38,7 @@ Michael Lee-
 
 Jacob Ramsey- Today- Learn more about Java, will study flash cards more, try some examples in InelliJ. Roadblock- Still no Revature connect. Tommorow- learn more OOP/Java concepts. 
 
-Joshua Cho-
+Joshua Cho- Learn more java concepts today and more about Github. Tomorrow learn about control flow statements. No roadblocks at this time.
 
 Colleen Lynch- Today we will learn more about Java and Git. Tomorrow we will learn about control flow statements, casting, and Agile vs. Waterfall. No noted barriers at this time. 
 
