@@ -1,4 +1,4 @@
 ## Notes
 
-Polymorphism-fields that have the same properties that allows for them to take on different parameters.  
+Polymorphism-fields that have the same objects that allows for them to take on different parameters based on what is in the code.  
 Parent classes to dictate methods that child classes can inherit via overriding (fruit has a color, and strawberries color is red) and overloading (strawberries are red, and they have a green stem). Used to make it so the code doesn't become redundant. 
