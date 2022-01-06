@@ -42,7 +42,7 @@ Joshua Cho- Learn more java concepts today and more about Github. Tomorrow learn
 
 Colleen Lynch- Today we will learn more about Java and Git. Tomorrow we will learn about control flow statements, casting, and Agile vs. Waterfall. No noted barriers at this time. 
 
-Twain Toussaint-
+Twain Toussaint- Learn more details for Java to help transition into tomorrows lesson where we will learn about control flow statements, and casting. No roadblocks. 
 ## Friday 
 James Langan-
 
