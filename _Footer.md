@@ -40,7 +40,7 @@ Jacob Ramsey- Today- Learn more about Java, will study flash cards more, try som
 
 Joshua Cho-
 
-Colleen Lynch-
+Colleen Lynch- Today we will learn more about Java and Git. Tomorrow we will learn about control flow statements, casting, and Agile vs. Waterfall. No noted barriers at this time. 
 
 Twain Toussaint-
 ## Friday 
