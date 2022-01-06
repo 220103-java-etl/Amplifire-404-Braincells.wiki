@@ -34,7 +34,7 @@ Twain Toussaint- Deeper dive into Java and explored IntelliJ more. No roadblocks
 ## Thursday
 James Langan-Today- We will be learning about Java and Git. Tomorrow- continue expanding on our knowledge of Java. Roadblock- have a little trouble understanding git.
 
-Michael Lee-
+Michael Lee- Today we will continue adding to our Java understanding and basic concepts, created some flashcards and began typing bootcamp. Tomorrow we will learn the development life cycle for software. Roadblocks - new typing set up is very slow.
 
 Jacob Ramsey- Today- Learn more about Java, will study flash cards more, try some examples in InelliJ. Roadblock- Still no Revature connect. Tommorow- learn more OOP/Java concepts. 
 
