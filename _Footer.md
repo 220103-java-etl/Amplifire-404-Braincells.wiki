@@ -46,7 +46,7 @@ Twain Toussaint- Learn more details for Java to help transition into tomorrows l
 ## Friday 
 James Langan-Yesterday- learned about branching, wrapping, and constructors. Today- expand knowledge on Java. Roadblock- Feeling confident about content, but a little worried about putting it into actual code.
 
-Michael Lee-
+Michael Lee- Yesterday we learned about branching, added to our understanding of constructors, and got introduced to wrapper classes. Did not manage to study any material but will catch up over the weekend. Tomorrow plan to go over week terms and concepts in detail. Finally have wifi at my new place so no more roadblocks.
 
 Jacob Ramsey-Yesterday- learned more OOP/Java concepts, branching, constructors, wrappers, pull request. Studied flash cards that were developed for that day. Today-(Morning) Worked on flash cards in the morning, consolidated weekly flash cards to a packet were I stored concepts I need more work on. Today learn more Java concepts and study flash cards.
 
