@@ -44,7 +44,7 @@ Colleen Lynch- Today we will learn more about Java and Git. Tomorrow we will lea
 
 Twain Toussaint- Learn more details for Java to help transition into tomorrows lesson where we will learn about control flow statements, and casting. No roadblocks. 
 ## Friday 
-James Langan-
+James Langan-Yesterday- learned about branching, wrapping, and constructors. Today- expand knowledge on Java. Roadblock- Feeling confident about content, but a little worried about putting it into actual code.
 
 Michael Lee-
 
