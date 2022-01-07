@@ -50,7 +50,7 @@ Michael Lee-
 
 Jacob Ramsey-Yesterday- learned more OOP/Java concepts, branching, constructors, wrappers, pull request. Studied flash cards that were developed for that day. Today-(Morning) Worked on flash cards in the morning, consolidated weekly flash cards to a packet were I stored concepts I need more work on. Today learn more Java concepts and study flash cards.
 
-Joshua Cho-
+Joshua Cho- Learned about constructors and other java topics yesterday. Will learn about packages and imports today. No roadblocks to note at the moment.
 
 Colleen Lynch- Yesterday we learned about JAVA constructors, wrapper classes, branches and pull requests on GIT. Today we will learn about packet, imports in GIT, control flow, casting, agile vs waterfall, and SDLC. I plan to study over the weekend to help solidify understanding of concepts thus far. No known barriers noted. 
 
