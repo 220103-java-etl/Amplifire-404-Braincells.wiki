@@ -48,7 +48,7 @@ James Langan-
 
 Michael Lee-
 
-Jacob Ramsey-
+Jacob Ramsey-Yesterday- learned more OOP/Java concepts, branching, constructors, wrappers, pull request. Studied flash cards that were developed for that day. Today-(Morning) Worked on flash cards in the morning, consolidated weekly flash cards to a packet were I stored concepts I need more work on. Today learn more Java concepts and study flash cards.
 
 Joshua Cho-
 
