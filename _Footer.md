@@ -52,6 +52,6 @@ Jacob Ramsey-Yesterday- learned more OOP/Java concepts, branching, constructors,
 
 Joshua Cho-
 
-Colleen Lynch-
+Colleen Lynch- Yesterday we learned about JAVA constructors, wrapper classes, branches and pull requests on GIT. Today we will learn about packet, imports in GIT, control flow, casting, agile vs waterfall, and SDLC. I plan to study over the weekend to help solidify understanding of concepts thus far. No known barriers noted. 
 
 Twain Toussaint- 
