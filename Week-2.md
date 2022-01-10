@@ -4,7 +4,7 @@
 
 James Langan- Yesterday- Reviewed notes and recording to prepare for QC. Today- Doing QC and 1 on 1. Roadblock- Nerves for QC.   
 
-Colleen Lynch-
+Colleen Lynch- Friday we wrapped up the first week, learned about packages, arrays, control flow statements, casing, and SDLC agile vs waterfall). Today we will have our first QC and one on one. Today we will cover access and non access modifiers, string builder/buffer, string API, variable scopes, DS&A. No noted barriers at this time. 
 
 Joshua Cho- Did review over the weekend. QC and 1-on-1s today. Roadblock would be being fully prepared for QCs.
 
