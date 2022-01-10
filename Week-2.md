@@ -10,6 +10,7 @@ Joshua Cho- Did review over the weekend. QC and 1-on-1s today. Roadblock would b
 
 Michael Lee-
 
-Jacob Ramsey-
+Jacob Ramsey-Friday-revied notes and flash cards for QC, learned more Java Concepts. Today-Perform QC and One on Ones. Roadblock-get over QC anxiety, fairly confident in my ability to answer but worried about getting choked up.
+
 
 Twain T-
