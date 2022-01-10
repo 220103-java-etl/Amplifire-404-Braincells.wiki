@@ -54,4 +54,4 @@ Joshua Cho- Learned about constructors and other java topics yesterday. Will lea
 
 Colleen Lynch- Yesterday we learned about JAVA constructors, wrapper classes, branches and pull requests on GIT. Today we will learn about packet, imports in GIT, control flow, casting, agile vs waterfall, and SDLC. I plan to study over the weekend to help solidify understanding of concepts thus far. No known barriers noted. 
 
-Twain Toussaint- 
+Twain Toussaint- Learned constructors and branches. Today's agenda's is packet import. No roadblocks.
