@@ -6,7 +6,7 @@ James Langan- Yesterday- Reviewed notes and recording to prepare for QC. Today- 
 
 Colleen Lynch-
 
-Joshua Cho-
+Joshua Cho- Did review over the weekend. QC and 1-on-1s today. Roadblock would be being fully prepared for QCs.
 
 Michael Lee-
 
