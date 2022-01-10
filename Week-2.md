@@ -14,3 +14,59 @@ Jacob Ramsey-Friday-revied notes and flash cards for QC, learned more Java Conce
 
 
 Twain T-
+
+# Tuesday
+
+James Langan- 
+
+Colleen Lynch-
+
+Joshua Cho-
+
+Michael Lee-
+
+Jacob Ramsey-
+
+Twain T-
+
+# Wednesday 
+
+James Langan- 
+
+Colleen Lynch-
+
+Joshua Cho-
+
+Michael Lee-
+
+Jacob Ramsey-
+
+Twain T-
+
+# Thursday
+
+James Langan- 
+
+Colleen Lynch-
+
+Joshua Cho-
+
+Michael Lee-
+
+Jacob Ramsey-
+
+Twain T-
+
+# Friday
+
+James Langan- 
+
+Colleen Lynch-
+
+Joshua Cho-
+
+Michael Lee-
+
+Jacob Ramsey-
+
+Twain T-
