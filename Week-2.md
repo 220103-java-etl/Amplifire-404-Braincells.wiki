@@ -13,8 +13,7 @@ Michael Lee-
 Jacob Ramsey-Friday-revied notes and flash cards for QC, learned more Java Concepts. Today-Perform QC and One on Ones. Roadblock-get over QC anxiety, fairly confident in my ability to answer but worried about getting choked up.
 
 
-Twain T-
-
+Twain Toussaint- Did a review for QC meeting and went over last week's notes. Today's agenda is the QC meeting and 1-on-1. My only roadblock is finding an efficient study method that helps me retain information.
 # Tuesday
 
 James Langan- 
