@@ -8,7 +8,7 @@ Colleen Lynch- Friday we wrapped up the first week, learned about packages, arra
 
 Joshua Cho- Did review over the weekend. QC and 1-on-1s today. Roadblock would be being fully prepared for QCs.
 
-Michael Lee-
+Michael Lee- Yesterday reviewed terms and concepts in preparation for QC, set up repo for assignments and completed 4 labs. Today - conducting QC and 1 on 1s with instructor. Roadblocks - Some errors I am encountering in IntelliJ, and anxiety for QC.
 
 Jacob Ramsey-Friday-revied notes and flash cards for QC, learned more Java Concepts. Today-Perform QC and One on Ones. Roadblock-get over QC anxiety, fairly confident in my ability to answer but worried about getting choked up.
 
