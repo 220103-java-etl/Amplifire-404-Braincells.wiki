@@ -22,7 +22,7 @@ Colleen Lynch- - [ ] Yesterday we had our first QC and 1:1. Today we will learn 
 
 Joshua Cho-
 
-Michael Lee-
+Michael Lee- Yesterday, felt pretty confident conducting 1 on 1s and QC, did not manage to study yesterday. Today - Going to take a quiz, and start incorporating applications into our code and learning. Will continue and try to complete a good chunk of labs today in order to maintain practice, and familiarity with terms. Roadblocks - None at this time.
 
 Jacob Ramsey-We performed one on ones and QC. Today- Learn more Java Concepts, create more flash cards, take quizzes.
 
