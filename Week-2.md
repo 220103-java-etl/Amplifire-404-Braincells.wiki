@@ -26,7 +26,7 @@ Michael Lee- Yesterday, felt pretty confident conducting 1 on 1s and QC, did not
 
 Jacob Ramsey-We performed one on ones and QC. Today- Learn more Java Concepts, create more flash cards, take quizzes. Barriers-refining studying methods to be more optimal.
 
-Twain T-
+Twain T- Had QC meeting and Moc interview. Learning more Java concepts and taking Week 1 quz. No roadblocks.
 
 # Wednesday 
 
