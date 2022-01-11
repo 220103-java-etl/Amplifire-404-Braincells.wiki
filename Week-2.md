@@ -20,7 +20,7 @@ James Langan- Yesterday- Completed QCs and 1 on 1s, using the feedback to review
 
 Colleen Lynch-
 
-Joshua Cho-
+Joshua Cho- Did QC and one-on-one mock interview yesterday. Today will learn more about Java concepts. Roadblock at the moment would be to put further time into studying concepts and be able to speak concise definitions of terms.
 
 Michael Lee-
 
