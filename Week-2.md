@@ -20,7 +20,7 @@ James Langan- Yesterday- Completed QCs and 1 on 1s, using the feedback to review
 
 Colleen Lynch- - [ ] Yesterday we had our first QC and 1:1. Today we will learn further regarding Java. Barriers include learning specifics of use for IntelliJ, but I am learning more and becoming more comfortable each day. 
 
-Joshua Cho-
+Joshua Cho- Did QC and one-on-one mock interview yesterday. Today will learn more about Java concepts. Roadblock at the moment would be to put further time into studying concepts and be able to speak concise definitions of terms.
 
 Michael Lee- Yesterday, felt pretty confident conducting 1 on 1s and QC, did not manage to study yesterday. Today - Going to take a quiz, and start incorporating applications into our code and learning. Will continue and try to complete a good chunk of labs today in order to maintain practice, and familiarity with terms. Roadblocks - None at this time.
 
