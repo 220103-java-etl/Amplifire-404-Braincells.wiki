@@ -24,7 +24,7 @@ Joshua Cho-
 
 Michael Lee-
 
-Jacob Ramsey-
+Jacob Ramsey-We performed one on ones and QC. Today- Learn more Java Concepts, create more flash cards, take quizzes.
 
 Twain T-
 
