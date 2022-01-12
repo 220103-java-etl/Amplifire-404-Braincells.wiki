@@ -37,7 +37,7 @@ Colleen Lynch- Yesterday we reviewed further JAVA functionalities, and learned a
 Joshua Cho- Reviewed Strings and further concepts around the data type yesterday. Today we will learn more concepts from both Java and Github. No notable roadblocks at the moment, just need to study more to get concepts solidified in my mind. 
 
 
-Michael Lee-
+Michael Lee- Yesterday, we reviewed strings and variables scopes, introduced the first project, managed to set up my first project repo and copy it over from Dan's original repo. Today we continue with java concepts and full stack apps. Roadblocks - time management between concept studying, lab practice and skeleton analysis.
 
 Jacob Ramsey-Yesterday- created flash cards, learned Java concepts, Studied concepts, looked at project outline and the skeleton. Today- learn more SD concepts and Java concepts. Roadblock- figuring out the implementation and syntax of some of the classes within the project skeleton.
 
