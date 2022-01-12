@@ -1,6 +1,6 @@
 ## Week 2
 
-# Monday- 
+# Monday 
 
 James Langan- Yesterday- Reviewed notes and recording to prepare for QC. Today- Doing QC and 1 on 1. Roadblock- Nerves for QC.   
 
@@ -30,7 +30,7 @@ Twain T- Had QC meeting and Moc interview. Learning more Java concepts and takin
 
 # Wednesday 
 
-James Langan- 
+James Langan- Yesterday- created repository for project 1, complete first quiz, did some of the coding assignments, and reviewed. today- continue to learn more about Java and plan for the project. Roadblock- was having a little trouble copying the project skeleton to my own repository on GitHub.
 
 Colleen Lynch- Yesterday we reviewed further JAVA functionalities, and learned about the firs project. Today we will learn more about JAVA and GIT. No barriers notes, just solidifying understanding of functionality and use of JAVA and GIT.
 
