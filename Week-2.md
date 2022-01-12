@@ -34,7 +34,8 @@ James Langan- Yesterday- created repository for project 1, complete first quiz, 
 
 Colleen Lynch- Yesterday we reviewed further JAVA functionalities, and learned about the firs project. Today we will learn more about JAVA and GIT. No barriers notes, just solidifying understanding of functionality and use of JAVA and GIT.
 
-Joshua Cho-
+Joshua Cho- Reviewed Strings and further concepts around the data type yesterday. Today we will learn more concepts from both Java and Github. No notable roadblocks at the moment, just need to study more to get concepts solidified in my mind. 
+
 
 Michael Lee-
 
