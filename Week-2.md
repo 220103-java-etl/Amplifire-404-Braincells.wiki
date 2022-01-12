@@ -38,7 +38,7 @@ Joshua Cho-
 
 Michael Lee-
 
-Jacob Ramsey-
+Jacob Ramsey-Yesterday- created flash cards, learned Java concepts, Studied concepts, looked at project outline and the skeleton. Today- learn more SD concepts and Java concepts. Roadblock- figuring out the implementation and syntax of some of the classes within the project skeleton.
 
 Twain T- Starting new project. No roadblocks.
 
