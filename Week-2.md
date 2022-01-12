@@ -40,7 +40,7 @@ Michael Lee-
 
 Jacob Ramsey-
 
-Twain T-
+Twain T- Starting new project. No roadblocks.
 
 # Thursday
 
