@@ -32,7 +32,7 @@ Twain T- Had QC meeting and Moc interview. Learning more Java concepts and takin
 
 James Langan- 
 
-Colleen Lynch-
+Colleen Lynch- Yesterday we reviewed further JAVA functionalities, and learned about the firs project. Today we will learn more about JAVA and GIT. No barriers notes, just solidifying understanding of functionality and use of JAVA and GIT.
 
 Joshua Cho-
 
