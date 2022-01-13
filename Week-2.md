@@ -55,7 +55,7 @@ Michael Lee-Yesterday we covered layering and exceptions and started our basic a
 
 Jacob Ramsey-Yesterday-went over Software Development architecture, learned some more concepts with exception handling, looked at an example where the SD architecture was semi applied. Studied some key concepts on my own time, played around with our console project some. Today- Learn more concepts about SD, look at a project 3 demonstration. Roadblock-connecting the dots on the specifics of how different layers of the SD architecture connect.
 
-Twain T-
+Twain Toussaint- Learned about layering in Java. Today we are going over more concepts. No roadblocks.
 
 # Friday
 
