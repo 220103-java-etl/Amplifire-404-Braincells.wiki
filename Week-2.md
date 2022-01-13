@@ -51,7 +51,7 @@ Colleen Lynch- Yesterday we learned about application architecture, full stack, 
 
 Joshua Cho- Learned about Java exceptions and catch blocks yesterday. Today will be learning about lists, sets and Queues. Only road block that comes to mind is making time for more studying.
 
-Michael Lee-
+Michael Lee-Yesterday we covered layering and exceptions and started our basic application model after work I studied some week 2 terms and kept working on the app. Today we will be going over more Java concepts and possibly adding on to our basic app. We will also be checking out a P3 showcase from another batch to get an idea of what it will look like for us. 
 
 Jacob Ramsey-Yesterday-went over Software Development architecture, learned some more concepts with exception handling, looked at an example where the SD architecture was semi applied. Studied some key concepts on my own time, played around with our console project some. Today- Learn more concepts about SD, look at a project 3 demonstration. Roadblock-connecting the dots on the specifics of how different layers of the SD architecture connect.
 
