@@ -47,7 +47,7 @@ Twain T- Went over string concepts and project outline. Starting new project. No
 
 James Langan- yesterday- did our first little mock project and some more of the labs. today- watch another group do their presentation for project 3, do some more labs, and continue learning about java processes. Roadblock- When do the mock library project and was asked to make the deletion, update and create functions on our own, I didn't really know where to start.   
 
-Colleen Lynch-
+Colleen Lynch- Yesterday we learned about application architecture, full stack, errors and exceptions. Today we will work on learning more JAVA and some GIT. No noted barriers at this time. 
 
 Joshua Cho-
 
