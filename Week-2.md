@@ -49,7 +49,7 @@ James Langan- yesterday- did our first little mock project and some more of the 
 
 Colleen Lynch- Yesterday we learned about application architecture, full stack, errors and exceptions. Today we will work on learning more JAVA and some GIT. No noted barriers at this time. 
 
-Joshua Cho-
+Joshua Cho- Learned about Java exceptions and catch blocks yesterday. Today will be learning about lists, sets and Queues. Only road block that comes to mind is making time for more studying.
 
 Michael Lee-
 
