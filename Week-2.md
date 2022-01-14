@@ -59,7 +59,7 @@ Twain Toussaint- Learned about layering in Java. Today we are going over more co
 
 # Friday
 
-James Langan- 
+James Langan- Yesterday- Learned about set, maps, and queues. Continued working on the MockDB. Did some more of the labs, Hacker challenges, and watched some videos on Java Today- Work on review what was already learned with my group and whole class. Continue independent review. do some more sole Java review. Roadblock- Still having some trouble taking concepts and putting them to code.
 
 Colleen Lynch- Yesterday we went through collection API and testing. Today we are learning more about Arrays, interfaces and git. I had a barrier with git push, and after fighting with git was able to complete a git merge that allowed me to process commands as needed again. 
 
