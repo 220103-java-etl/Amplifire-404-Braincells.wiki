@@ -65,7 +65,7 @@ Colleen Lynch- Yesterday we went through collection API and testing. Today we ar
 
 Joshua Cho- Learned about lists, sets, queues and maps yesterday. Today we will be learning about interfaces. Roadblock would be integrating all the skills I've learned so far into my work.
 
-Michael Lee-
+Michael Lee- Yesterday we went through APIs, collection interfaces, and introduction to testing. Caught up my MockDB file with expected update collection, finished some more flashcards but need to complete all of them over the weekend. Today - we will be looking over a new interfaces and the last terms of the week. Roadblocks - My bed is too comfortable, and keeps me prisoner within the blankets, will be breaking out soon.
 
 Jacob Ramsey-Yesterday-did some coding challenges, created flash cards, studied learned about Data structures collections, testing, ext..Today-In the morning I did some of the coding questions with tests and study yesterdays flashcards. do some review on topics covered already, learn no SD topics, create flash cards, study flash cards, do some more work with coding challenges. Roadblocks-none
 
