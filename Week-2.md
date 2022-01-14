@@ -61,7 +61,7 @@ Twain Toussaint- Learned about layering in Java. Today we are going over more co
 
 James Langan- 
 
-Colleen Lynch-
+Colleen Lynch- Yesterday we went through collection API and testing. Today we are learning more about Arrays, interfaces and git. I had a barrier with git push, and after fighting with git was able to complete a git merge that allowed me to process commands as needed again. 
 
 Joshua Cho- Learned about lists, sets, queues and maps yesterday. Today we will be learning about interfaces. Roadblock would be integrating all the skills I've learned so far into my work.
 
