@@ -67,6 +67,6 @@ Joshua Cho- Learned about lists, sets, queues and maps yesterday. Today we will 
 
 Michael Lee-
 
-Jacob Ramsey-
+Jacob Ramsey-Yesterday-did some coding challenges, created flash cards, studied learned about Data structures collections, testing, ext..Today-In the morning I did some of the coding questions with tests and study yesterdays flashcards. do some review on topics covered already, learn no SD topics, create flash cards, study flash cards, do some more work with coding challenges. Roadblocks-none
 
 Twain T-
