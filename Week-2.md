@@ -26,7 +26,7 @@ Michael Lee- Yesterday, felt pretty confident conducting 1 on 1s and QC, did not
 
 Jacob Ramsey-We performed one on ones and QC. Today- Learn more Java Concepts, create more flash cards, take quizzes. Barriers-refining studying methods to be more optimal.
 
-Twain T- Had QC meeting and Moc interview. Learning more Java concepts and taking Week 1 quz. No roadblocks.
+Twain Toussaint- Had QC meeting and Moc interview. Learning more Java concepts and taking Week 1 quiz. No roadblocks.
 
 # Wednesday 
 
@@ -41,7 +41,7 @@ Michael Lee- Yesterday, we reviewed strings and variables scopes, introduced the
 
 Jacob Ramsey-Yesterday- created flash cards, learned Java concepts, Studied concepts, looked at project outline and the skeleton. Today- learn more SD concepts and Java concepts. Roadblock- figuring out the implementation and syntax of some of the classes within the project skeleton.
 
-Twain T- Went over string concepts and project outline. Starting new project. No roadblocks.
+Twain Toussaint- Went over string concepts and project outline. Starting a new project. No roadblocks.
 
 # Thursday
 
@@ -69,4 +69,4 @@ Michael Lee-
 
 Jacob Ramsey-Yesterday-did some coding challenges, created flash cards, studied learned about Data structures collections, testing, ext..Today-In the morning I did some of the coding questions with tests and study yesterdays flashcards. do some review on topics covered already, learn no SD topics, create flash cards, study flash cards, do some more work with coding challenges. Roadblocks-none
 
-Twain T-
+Twain Toussaint- Yesterday we did list practices. Today we are going over interfaces and arrays. No roadblocks.
