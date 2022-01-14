@@ -63,7 +63,7 @@ James Langan-
 
 Colleen Lynch-
 
-Joshua Cho-
+Joshua Cho- Learned about lists, sets, queues and maps yesterday. Today we will be learning about interfaces. Roadblock would be integrating all the skills I've learned so far into my work.
 
 Michael Lee-
 
