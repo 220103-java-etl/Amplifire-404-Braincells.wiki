@@ -9,6 +9,9 @@ Colleen Lynch- Over the weekend I took the practice coding challenge, and studie
 
 James Langan- yesterday- over the weekend I studied more and did some more coding practice, and watched some YouTube videos on the basics of Java. Attempted some work on the project. Today- Take the quizzes and coding challenge. Learn about SQL and watch some more videos about Java. Roadblock- Still having trouble with the actual code. 
 
+Twain Toussaint- Over the weekend I went over concepts. Today we are working on projects and learn about SQL. No roadblocks.
+
+
 ## Wednesday
 
 
