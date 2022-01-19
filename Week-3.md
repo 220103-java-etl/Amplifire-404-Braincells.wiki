@@ -23,6 +23,8 @@ Joshua Cho- Yesterday did QC, and quizes. Learned to create AWS account. Will le
 
 James Langan Yesterday- Did our quizzes and QC. Did more review on Java topics. Today- Learn about databases and AWS. Continue to review topics I don't understand. Roadblock- still have trouble putting anything into code. 
 
+Twain Toussaint- Yesterday did our QC and quiz. Learning more about databases and AWS today. No roadbloacks.
+
 ## Thursday 
 
 ## Friday 
