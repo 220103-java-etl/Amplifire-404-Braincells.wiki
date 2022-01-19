@@ -13,6 +13,8 @@ Twain Toussaint- Over the weekend I went over concepts. Today we are working on 
 
 Joshua Cho- Reviewed for coding challenge over the long weekend. Will be working on the quiz and coding challenge. Roadblock for me is currently being able to concisely define coding concept definitions.
 
+Michael Lee - Over the weekend I reviewed terms and studied in preparation for QC and coding challenge. I had a really hard time figuring out the test file for some of my practice questions so that was my true roadblock. I also worked a little on project one and getting everything set up and some class files. 
+
 ## Wednesday
 
 Colleen Lynch- Yesterday we completed out week 2 quizzes, and QC. Today we are going to learn about cloud computing, was, and SQL. Roadblocks are just fully grasping concepts, I have been reviewing notes, watching videos, and prating on websites to increase skill set. 
