@@ -21,6 +21,8 @@ Jacob Ramsey-Yesterday-Took quizzes, reviewed for QC, went over quizzes, created
 
 Joshua Cho- Yesterday did QC, and quizes. Learned to create AWS account. Will learn about SQL and indexes today. Roadblock is just being able to give clear professional definitions of concepts we have learned about so far.
 
+James Langan Yesterday- Did our quizzes and QC. Did more review on Java topics. Today- Learn about databases and AWS. Continue to review topics I don't understand. Roadblock- still have trouble putting anything into code. 
+
 ## Thursday 
 
 ## Friday 
