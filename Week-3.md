@@ -16,6 +16,8 @@ Twain Toussaint- Over the weekend I went over concepts. Today we are working on 
 
 Colleen Lynch- Yesterday we completed out week 2 quizzes, and QC. Today we are going to learn about cloud computing, was, and SQL. Roadblocks are just fully grasping concepts, I have been reviewing notes, watching videos, and prating on websites to increase skill set. 
 
+Jacob Ramsey-Yesterday-Took quizzes, reviewed for QC, went over quizzes, created AWS account. Today- Learn about Databases, do some project work, study concepts. Roadblock-working on project tests, tests are not passing even though it appears they should. Waiting to do more work on project to see how well it will integrate with Database and actual Front end. 
+
 ## Thursday 
 
 ## Friday 
