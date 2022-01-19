@@ -19,6 +19,8 @@ Colleen Lynch- Yesterday we completed out week 2 quizzes, and QC. Today we are g
 
 Jacob Ramsey-Yesterday-Took quizzes, reviewed for QC, went over quizzes, created AWS account. Today- Learn about Databases, do some project work, study concepts. Roadblock-working on project tests, tests are not passing even though it appears they should. Waiting to do more work on project to see how well it will integrate with Database and actual Front end. 
 
+Joshua Cho- Yesterday did QC, and quizes. Learned to create AWS account. Will learn about SQL and indexes today. Roadblock is just being able to give clear professional definitions of concepts we have learned about so far.
+
 ## Thursday 
 
 ## Friday 
