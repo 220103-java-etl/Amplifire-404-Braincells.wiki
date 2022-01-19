@@ -14,6 +14,7 @@ Twain Toussaint- Over the weekend I went over concepts. Today we are working on 
 
 ## Wednesday
 
+Colleen Lynch- Yesterday we completed out week 2 quizzes, and QC. Today we are going to learn about cloud computing, was, and SQL. Roadblocks are just fully grasping concepts, I have been reviewing notes, watching videos, and prating on websites to increase skill set. 
 
 ## Thursday 
 
