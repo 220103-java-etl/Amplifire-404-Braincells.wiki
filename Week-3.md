@@ -25,6 +25,8 @@ James Langan Yesterday- Did our quizzes and QC. Did more review on Java topics. 
 
 Twain Toussaint- Yesterday did our QC and quiz. Learning more about databases and AWS today. No roadbloacks.
 
+Michael Lee - yesterday got a head start on SQL terms and setting up an account. Today we will be focusing on databases and learning all of its components and syntax. Continue adding on to terms and staying ahead while continuing to add to the structure of the project is also a goal. Hopefully no roadblocks arise.
+
 ## Thursday 
 
 ## Friday 
