@@ -11,6 +11,7 @@ James Langan- yesterday- over the weekend I studied more and did some more codin
 
 Twain Toussaint- Over the weekend I went over concepts. Today we are working on projects and learn about SQL. No roadblocks.
 
+Joshua Cho- Reviewed for coding challenge over the long weekend. Will be working on the quiz and coding challenge. Roadblock for me is currently being able to concisely define coding concept definitions.
 
 ## Wednesday
 
