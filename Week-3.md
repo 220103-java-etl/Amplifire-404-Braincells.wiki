@@ -36,4 +36,6 @@ Jacob Ramsey- Yesterday set up AWS Database, got started in Debeaver and relatio
 
 Joshua Cho - Learned about aws and some sql concepts yesterday. Will learn about more sql and join statements today. Roadblock is finding more time for my project.
 
+Twain Toussaint- YEsterday I learned aws and SQL concepts. Today will be more SQL concepts. No roadblocks.
+
 ## Friday 
