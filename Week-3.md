@@ -31,4 +31,6 @@ Michael Lee - yesterday got a head start on SQL terms and setting up an account.
 
 ## Thursday 
 
+Joshua Cho - Learned about aws and some sql concepts yesterday. Will learn about more sql and join statements today. Roadblock is finding more time for my project.
+
 ## Friday 
