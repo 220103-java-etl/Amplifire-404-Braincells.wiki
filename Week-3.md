@@ -32,6 +32,8 @@ Michael Lee - yesterday got a head start on SQL terms and setting up an account.
 ## Thursday 
 James Langan- yesterday- learned about SQL, AWS, and created our first database. Continued reviewing java. today- continue working with SQL and connect it to java. Continue with reviewing of Java and try to work on the project. Roadblock- still not fully understanding how to to put java into code.
 
+Jacob Ramsey- Yesterday set up AWS Database, got started in Debeaver and relational data base concepts. Today-Learn more SQL concepts, work in Debeaver some more connect Debeaver to Java. Roadblocks non so far.
+
 Joshua Cho - Learned about aws and some sql concepts yesterday. Will learn about more sql and join statements today. Roadblock is finding more time for my project.
 
 ## Friday 
