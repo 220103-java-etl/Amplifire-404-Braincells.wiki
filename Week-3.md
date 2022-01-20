@@ -30,6 +30,7 @@ Twain Toussaint- Yesterday did our QC and quiz. Learning more about databases an
 Michael Lee - yesterday got a head start on SQL terms and setting up an account. Today we will be focusing on databases and learning all of its components and syntax. Continue adding on to terms and staying ahead while continuing to add to the structure of the project is also a goal. Hopefully no roadblocks arise.
 
 ## Thursday 
+James Langan- yesterday- learned about SQL, AWS, and created our first database. Continued reviewing java. today- continue working with SQL and connect it to java. Continue with reviewing of Java and try to work on the project. Roadblock- still not fully understanding how to to put java into code.
 
 Joshua Cho - Learned about aws and some sql concepts yesterday. Will learn about more sql and join statements today. Roadblock is finding more time for my project.
 
