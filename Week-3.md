@@ -38,4 +38,6 @@ Joshua Cho - Learned about aws and some sql concepts yesterday. Will learn about
 
 Twain Toussaint- YEsterday I learned aws and SQL concepts. Today will be more SQL concepts. No roadblocks.
 
+Colleen Lynch: Yesterday we learned about AWS and SQL. Today we will learn how to connect SQL into JAVA. Roadblocks are just building up skills and knowledge. I have been using flash cards and working through challenges on Sololearn to build skillset. 
+
 ## Friday 
