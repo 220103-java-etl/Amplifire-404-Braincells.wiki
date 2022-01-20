@@ -40,4 +40,6 @@ Twain Toussaint- YEsterday I learned aws and SQL concepts. Today will be more SQ
 
 Colleen Lynch: Yesterday we learned about AWS and SQL. Today we will learn how to connect SQL into JAVA. Roadblocks are just building up skills and knowledge. I have been using flash cards and working through challenges on Sololearn to build skillset. 
 
+Michael Lee - Yesterday, learned about SQL and started manipulating our databases using PostgreSQL and DBeaver. Today we will be adding on to those skills and learning about Joins and database integration onto Java aim to fully work on catching up on terms and the project for the rest of the day. No roadblocks except there not being enough hours in the day.
+
 ## Friday 
