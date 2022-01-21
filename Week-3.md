@@ -47,3 +47,5 @@ Michael Lee - Yesterday, learned about SQL and started manipulating our database
 Joshua Cho- Learned about integrating sql to java to be able to use data bases with Java. Today will be learning about statements and Mavel. Roadblock is simply making time to reinforce the learning done during work hours to ensure I maintain the information.
 
 Colleen Lynch- Yesterday we learned how to connect SQL database to JAVA with JDBC. Today we will learn about ACID and statements. Roadblock in utilizing content learned in project, but working through issues one at a time. 
+
+Twain Toussaint- Learned how to connect SQL database to Java. Today will be about statements. No roadblocks.
