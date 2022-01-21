@@ -43,3 +43,5 @@ Colleen Lynch: Yesterday we learned about AWS and SQL. Today we will learn how t
 Michael Lee - Yesterday, learned about SQL and started manipulating our databases using PostgreSQL and DBeaver. Today we will be adding on to those skills and learning about Joins and database integration onto Java aim to fully work on catching up on terms and the project for the rest of the day. No roadblocks except there not being enough hours in the day. Nevermind, a new roadblock has been keeping up with the demos and moving back and forth between PosgreSQL and Java. I need the recordings to solidify my learning because right now I am very far behind. 
 
 ## Friday 
+
+Joshua Cho- Learned about integrating sql to java to be able to use data bases with Java. Today will be learning about statements and Mavel. Roadblock is simply making time to reinforce the learning done during work hours to ensure I maintain the information.
