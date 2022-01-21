@@ -48,4 +48,6 @@ Joshua Cho- Learned about integrating sql to java to be able to use data bases w
 
 Colleen Lynch- Yesterday we learned how to connect SQL database to JAVA with JDBC. Today we will learn about ACID and statements. Roadblock in utilizing content learned in project, but working through issues one at a time. 
 
+Jacob Ramsey- Yesterday - Worked more with Dbeaver, worked with JDBC, learned so SQL concepts, studied, worked on getting project persisted . Today-Learn more SQL concepts, work with PostSQL more., work on project some more,study. Roadblocks tests are working but doesn't appear to be working properly.
+
 Twain Toussaint- Learned how to connect SQL database to Java. Today will be about statements. No roadblocks.
