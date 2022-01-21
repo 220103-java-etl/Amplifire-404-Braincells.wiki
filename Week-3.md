@@ -53,3 +53,5 @@ Jacob Ramsey- Yesterday - Worked more with Dbeaver, worked with JDBC, learned so
 James Langan- Yesterday- learned how to connected my SQL database to my Java project and the sublanguages of the SQL. Continued reviewing java processes and tried some more practice coding. Today- Learn more about SQL and connecting to Java. Do some more java review and attempt some of the project. Roadblock- Still having some trouble with putting java to code.
 
 Twain Toussaint- Learned how to connect SQL database to Java. Today will be about statements. No roadblocks.
+
+Michael Lee - Yesterday, worked on DBeaver and began connecting the database to Java. Learned some more statements and dependencies that we can involve with our code. Today we will keep building upon it and learn about normalization and other database concepts. Going to be working on project a lot over the weekend since I feel like I have fallen behind with the roadblock I had yesterday, just need to actually find the hours in the day to do so. Roadblock - some, but one step a time will get me caught up and ready for next week.
