@@ -50,4 +50,6 @@ Colleen Lynch- Yesterday we learned how to connect SQL database to JAVA with JDB
 
 Jacob Ramsey- Yesterday - Worked more with Dbeaver, worked with JDBC, learned so SQL concepts, studied, worked on getting project persisted . Today-Learn more SQL concepts, work with PostSQL more., work on project some more,study. Roadblocks tests are working but doesn't appear to be working properly.
 
+James Langan- Yesterday- learned how to connected my SQL database to my Java project and the sublanguages of the SQL. Continued reviewing java processes and tried some more practice coding. Today- Learn more about SQL and connecting to Java. Do some more java review and attempt some of the project. Roadblock- Still having some trouble with putting java to code.
+
 Twain Toussaint- Learned how to connect SQL database to Java. Today will be about statements. No roadblocks.
