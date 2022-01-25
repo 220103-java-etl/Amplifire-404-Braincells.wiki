@@ -8,6 +8,7 @@ James Langan- yesterday- did QCs, project check-ins, and learned some of the bas
 Colleen Lynch- Yesterday we had QC and started to learn about HTML. Today we will learn more HTML concepts and take our quiz. I have been working through the project, set up the db, and working through coding in IntelliJ. 
 
 Jacob Ramsey-Yesterday-dived into some Html, took QC, worked on project testing and formateing, studied concepts.Today-learn about servelets, learn more html, take quizes, create flash cards, work on App project form delete methods and update user reim available. Roadblocks-none today so far.
+
 Wednesday-
 
 Thursday-
