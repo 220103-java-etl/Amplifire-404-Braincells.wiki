@@ -13,6 +13,8 @@ Twain Toussaint- Yesterday was QC, and we started an intro to HTML. Today is mor
 
 Joshua- Did QCs and learned introduction to HTML yesterday. Today will learn more about HTML and take weekly quizes. Roadblock is simply taking time to work on the project more.
 
+Michael Lee - Yesterday, we had 1 on 1 that were focused in project check ins and project progress. We also had QC and I touched up on my project by confirming that I was able to connect to my database.
+
 Wednesday-
 
 Thursday-
