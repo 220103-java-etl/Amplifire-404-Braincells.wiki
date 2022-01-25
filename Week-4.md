@@ -9,6 +9,8 @@ Colleen Lynch- Yesterday we had QC and started to learn about HTML. Today we wil
 
 Jacob Ramsey-Yesterday-dived into some Html, took QC, worked on project testing and formateing, studied concepts.Today-learn about servelets, learn more html, take quizes, create flash cards, work on App project form delete methods and update user reim available. Roadblocks-none today so far.
 
+Twain Toussaint- Yesterday was QC, and we started an intro to HTML. Today is more HTML and weekly quiz. No roadblocks.
+
 Wednesday-
 
 Thursday-
