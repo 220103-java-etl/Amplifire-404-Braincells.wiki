@@ -11,6 +11,8 @@ Jacob Ramsey-Yesterday-dived into some Html, took QC, worked on project testing 
 
 Twain Toussaint- Yesterday was QC, and we started an intro to HTML. Today is more HTML and weekly quiz. No roadblocks.
 
+Joshua- Did QCs and learned introduction to HTML yesterday. Today will learn more about HTML and take weekly quizes. Roadblock is simply taking time to work on the project more.
+
 Wednesday-
 
 Thursday-
