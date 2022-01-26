@@ -17,6 +17,9 @@ Michael Lee - Yesterday, we had 1 on 1 that were focused in project check ins an
 
 Wednesday-
 
+
+Colleen Lynch- Yesterday we learned about HTTP and servlets. I worked on my project and practiced with HTML. Today we will learn more servlet concepts. 
+
 Thursday-
 
 Friday-
