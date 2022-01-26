@@ -17,6 +17,7 @@ Michael Lee - Yesterday, we had 1 on 1 that were focused in project check ins an
 
 Wednesday-
 
+Jacob Ramsey- Yesterday-Studied HTML and HTTP concepts, saw some examples of useing both, looked at how to use servlets in Java. Today- learn more about servlets, study concepts, think about HTML page design for project, button up some final functionalities I would like to add to DAOs. Roadblock-none
 
 Colleen Lynch- Yesterday we learned about HTTP and servlets. I worked on my project and practiced with HTML. Today we will learn more servlet concepts. 
 
