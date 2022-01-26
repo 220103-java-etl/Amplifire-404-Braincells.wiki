@@ -20,6 +20,8 @@ Wednesday-
 
 Colleen Lynch- Yesterday we learned about HTTP and servlets. I worked on my project and practiced with HTML. Today we will learn more servlet concepts. 
 
+Joshua Cho - Learned HTML and introduction to Servlets yesterday. Will continue to Learn about Servlets and do one-on-ones with Daniel regarding Project 1 today. Experiencing a roadblock in my project 1 progress and will be asking for some specific advice during the meeting today.
+
 Thursday-
 
 Friday-
