@@ -25,6 +25,8 @@ Joshua Cho - Learned HTML and introduction to Servlets yesterday. Will continue 
 
 James- yesterday- reviewed some more java and learned more about Java. today- continue expanding knowledge on topics. Roadblock- Java 
 
+Twain Toussaint- Yesterday did more Java review along with HTTP. Today will be more Servlet reviews. No roadblocks.
+
 Thursday-
 
 
