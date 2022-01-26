@@ -27,6 +27,8 @@ James- yesterday- reviewed some more java and learned more about Java. today- co
 
 Twain Toussaint- Yesterday did more Java review along with HTTP. Today will be more Servlet reviews. No roadblocks.
 
+Michael Lee - Yesterday we learned about servelts and did my first html "about me" page. While we had open time I worked on my project and finished the updates I needed to add to the UserDAO and UserService. Next is finishing the ReimbursementDAO and service. Integrating it with HTML and creating the front end would be the next steps. Roadbloacks - FIghting eye strain, and working through unknown code and unbugging it are my only roadblocks.
+
 Thursday-
 
 
