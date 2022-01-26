@@ -23,6 +23,10 @@ Colleen Lynch- Yesterday we learned about HTTP and servlets. I worked on my proj
 
 Joshua Cho - Learned HTML and introduction to Servlets yesterday. Will continue to Learn about Servlets and do one-on-ones with Daniel regarding Project 1 today. Experiencing a roadblock in my project 1 progress and will be asking for some specific advice during the meeting today.
 
+James- yesterday- reviewed some more java and learned more about Java. today- continue expanding knowledge on topics. Roadblock- Java 
+
 Thursday-
+
+
 
 Friday-
