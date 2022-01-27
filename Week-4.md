@@ -31,6 +31,8 @@ Michael Lee - Yesterday we learned about servelts and did my first html "about m
 
 Thursday-
 
+Jacob Ramsey- Yesterday- learned about Servlet concepts, HTTP requests, Servlet lifecycle, Studied, buttoned up project as a console app, worked on my own learning more about Servlets. Today- Learn and work with Servlets, think about a design for the html pages, set up more flash cards, study on my own. Roadblocks-none as of yesterday.
+
 Joshua - Yesterday we worked on learning more about servlets and a demo of servlets in use. Today we will be learning about more web services and finish up the 1-on-1s. Roadblock continues to be simply making time for my project to be able to finish on time.
 
 Twain Toussaint- Worked on servlets yesterday. Today we'll get more in debth with http. No road blocks.
