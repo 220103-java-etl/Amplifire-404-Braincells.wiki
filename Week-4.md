@@ -39,5 +39,7 @@ Twain Toussaint- Worked on servlets yesterday. Today we'll get more in debth wit
 
 Michael Lee - Yesterday we learned more about servlets and their structure, I managed to complete my ReimbursementDAO and ReimbursementService layers on my project not the only main steps ahead is testing and checking out all the boxes from the requirements. As we learn more about developing our own webpage and structuring all together I will do so as well with my own app. Today I will probably work in incorporating servlets and making my app WAR based. No roadblocks.
 
+Colleen Lynch- Yesterday we learned about servlets, and practiced using them. Today we are learning about APIs. I am working through my project, and have a check in with Dan today. 
+
 
 Friday-
