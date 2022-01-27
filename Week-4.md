@@ -37,5 +37,7 @@ Joshua - Yesterday we worked on learning more about servlets and a demo of servl
 
 Twain Toussaint- Worked on servlets yesterday. Today we'll get more in debth with http. No road blocks.
 
+Michael Lee - Yesterday we learned more about servlets and their structure, I managed to complete my ReimbursementDAO and ReimbursementService layers on my project not the only main steps ahead is testing and checking out all the boxes from the requirements. As we learn more about developing our own webpage and structuring all together I will do so as well with my own app. Today I will probably work in incorporating servlets and making my app WAR based. No roadblocks.
+
 
 Friday-
