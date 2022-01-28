@@ -48,5 +48,5 @@ Joshua Cho - Yesterday we learned about APIs. Today we will be learning about CS
 
 Colleen Lynch- Yesterday we learned about web services, and I had my project one check it. This morning we will complete a review, and learning about CSS. I received direction and am implementing suggestions from project one check in. 
 
-
+Jacob Ramsey- Yesterday-Learned new concepts with Java Servlets and how to implement them, Talked about REST, web services, URL and other core concepts. Studied and worked on implementing servlets in my project. Today- work on project more, do some review learn CSS. Roadblocks- possible styleing and creating an architecture that adheres to REST.
 
