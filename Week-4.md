@@ -46,5 +46,7 @@ Friday-
 
 Joshua Cho - Yesterday we learned about APIs. Today we will be learning about CSS topics. Working on my project today and this weekend to ensure I'm able to finish on time.
 
+Colleen Lynch- Yesterday we learned about web services, and I had my project one check it. This morning we will complete a review, and learning about CSS. I received direction and am implementing suggestions from project one check in. 
+
 
 
