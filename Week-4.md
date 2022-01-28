@@ -52,3 +52,4 @@ Jacob Ramsey- Yesterday-Learned new concepts with Java Servlets and how to imple
 
 Michael Lee - Yesterday talked about REST and web services. We also reviewed status codes and what they mean. Fully learned how to implement servlets into our java application and now its time to implement it into my project, which I will be doing over the weekend to be fully caught up by the time we learn javascript that should be the only thing left for my project. Roadblocks - was having issues connecting the practice servlet but I ended up figuring it out with help from teammates.
 
+Twain Toussaint- Went into more depth with Servlets and learned REST yesterday. Getting into CSS today. No roadblocks.
