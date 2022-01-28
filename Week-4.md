@@ -43,3 +43,8 @@ Colleen Lynch- Yesterday we learned about servlets, and practiced using them. To
 
 
 Friday-
+
+Joshua Cho - Yesterday we learned about APIs. Today we will be learning about CSS topics. Working on my project today and this weekend to ensure I'm able to finish on time.
+
+
+
