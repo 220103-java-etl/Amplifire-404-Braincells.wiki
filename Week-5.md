@@ -6,6 +6,8 @@ Joshua Cho - Worked on project over the weekend. Today will be doing group mock 
 
 Colleen Lynch- This weekend I worked on my project and studied HTML and CSS. Today we will learn about JavaScript. Roadblocks: implementing portions of the program for the project. 
 
+Twain Toussaint- Did more work on project. Today starting JavaScript. No roadblocks.
+
 Tuesday
 
 Wednesday
