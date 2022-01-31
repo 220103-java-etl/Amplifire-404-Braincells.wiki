@@ -8,6 +8,8 @@ Colleen Lynch- This weekend I worked on my project and studied HTML and CSS. Tod
 
 Twain Toussaint- Did more work on project. Today starting JavaScript. No roadblocks.
 
+Michael Lee - This weekend I worked a bunch on the project and got my login and initial redirects to work, now I just need to implement employee, managers, and reimbursements menus and the only thing left will be styling. Roadblocks - Not enough hours in the day, it feels like to add and de bug all things I want in the project.
+
 Tuesday
 
 Wednesday
