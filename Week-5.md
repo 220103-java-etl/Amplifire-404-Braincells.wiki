@@ -12,6 +12,8 @@ Michael Lee - This weekend I worked a bunch on the project and got my login and 
 
 Tuesday
 
+Jacob Ramsey-Today- Yesterday Learn Java Script, study, work on project, did group mock interviews. Today- Study, work on project, learn more Java Script and how to implement it in our project. Roadblocks- some challenges with project but expecting them to be solved with Java Script
+
 Wednesday
 
 Thursday
