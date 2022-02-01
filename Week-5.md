@@ -14,6 +14,8 @@ Tuesday
 
 Jacob Ramsey-Yesterday- Learn Java Script, study, work on project, did group mock interviews. Today- Study, work on project, learn more Java Script and how to implement it in our project. Roadblocks- some challenges with project but expecting them to be solved with Java Script
 
+Twain Toussaint- Yesterday, started intro to JAvaScript. Today we're going more into detail with DOM. No roadblocks.
+
 Wednesday
 
 Thursday
