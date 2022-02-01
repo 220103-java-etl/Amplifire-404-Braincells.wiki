@@ -20,6 +20,8 @@ Joshua Cho - Yesterday we did Quizes and the mock inteview, then worked on intro
 
 Colleen Lynch- Yesterday we took quizzes, and started to learn about JavaScript. Today we will learn more JavaScript concepts. 
 
+Michael Lee - Yesterday we began learning JavaScript and today we will adding on to the concepts so they can best implemented into our project. Plan on working on project some more and start bringing it all together. Roadblocks - Fighting through the mental barriers.
+
 Wednesday
 
 Thursday
