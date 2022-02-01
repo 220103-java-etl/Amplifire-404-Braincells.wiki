@@ -18,6 +18,8 @@ Twain Toussaint- Yesterday, started intro to JAvaScript. Today we're going more 
 
 Joshua Cho - Yesterday we did Quizes and the mock inteview, then worked on introduction to Java Script. Today we will learn more about Java Script more topics on the subject. Roadblocks: integrating all the learned concepts into actual code in the context of project 1.
 
+Colleen Lynch- Yesterday we took quizzes, and started to learn about JavaScript. Today we will learn more JavaScript concepts. 
+
 Wednesday
 
 Thursday
