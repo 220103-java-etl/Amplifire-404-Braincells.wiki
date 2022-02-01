@@ -16,6 +16,8 @@ Jacob Ramsey-Yesterday- Learn Java Script, study, work on project, did group moc
 
 Twain Toussaint- Yesterday, started intro to JAvaScript. Today we're going more into detail with DOM. No roadblocks.
 
+Joshua Cho - Yesterday we did Quizes and the mock inteview, then worked on introduction to Java Script. Today we will learn more about Java Script more topics on the subject. Roadblocks: integrating all the learned concepts into actual code in the context of project 1.
+
 Wednesday
 
 Thursday
