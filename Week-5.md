@@ -26,6 +26,9 @@ Wednesday
 
 Michael Lee - yesterday we covered JavaScript functions and sending and receiving servlet requests using JS. Today we continue building on them and implementing them into our projects. Today I will keep working on my project and hopefully being done with the majority of it, so I am able to present on Friday. Roadblocks, hopefully none as everybody continues working on their projects, sometimes I just need another set of eyes to help me edge out areas of my code that are slowing me down.  
 
+Colleen Lynch- Yesterday we learned about JS DOM, AJAX, and other JS concepts. I worked on my project, problem solving through issues. Today we are having a portfolio orientation, and working on projects. 
+
+
 Thursday
 
 Friday
