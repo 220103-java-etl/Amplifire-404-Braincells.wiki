@@ -30,7 +30,7 @@ Colleen Lynch- Yesterday we learned about JS DOM, AJAX, and other JS concepts. I
 
 Joshua Cho - Yesterday we learned more about Java Script and using it in our projects. Today We will learn more about Javascript concepts and how to integrate them into our projects along with an orientation today. Roadblocks: Need to properly learn how interactions between front end and back end communication works in order to really be able to progress in my project.
 
-
+Jacob Ramsey-Yesterday- Learn Java Script XMLHTTPRequest, study, work on project. Today- Study, work on project, Get orientation on portfolio. Roadblocks- No huge challenges wrapping up project putting some last minute business logic.
 
 Thursday
 
