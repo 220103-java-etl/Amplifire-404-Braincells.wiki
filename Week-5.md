@@ -28,6 +28,9 @@ Michael Lee - yesterday we covered JavaScript functions and sending and receivin
 
 Colleen Lynch- Yesterday we learned about JS DOM, AJAX, and other JS concepts. I worked on my project, problem solving through issues. Today we are having a portfolio orientation, and working on projects. 
 
+Joshua Cho - Yesterday we learned more about Java Script and using it in our projects. Today We will learn more about Javascript concepts and how to integrate them into our projects along with an orientation today. Roadblocks: Need to properly learn how interactions between front end and back end communication works in order to really be able to progress in my project.
+
+
 
 Thursday
 
