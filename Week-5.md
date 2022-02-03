@@ -44,4 +44,6 @@ Colleen Lynch- Yesterday we learned about JS concepts, including promises. I wor
 
 Twain Toussaint- Learned more about JavaScript yesterday and worked on the projet. Today will be having Cumulative QC. No roadblocks.
 
+Jacob Ramsey- Yesterday learned more JavaScript and a different way to handle HTTPRequest, worked on project practically ready for deployement. Today-work on project more, perform cummulative QC.Roadblocks- none.
+
 Friday
