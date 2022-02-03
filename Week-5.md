@@ -40,4 +40,6 @@ Michael Lee - Yesterday, kept working on project. Only thing left to incorporate
 
 Joshua Cho - Yesterday worked on project and learned last bits of info for implementing JS to the project. Will be working more on the project today with some review for Cumulative QC today. Roadblocks- Finishing my project on time!
 
+Colleen Lynch- Yesterday we learned about JS concepts, including promises. I worked on my project, working through issues that arose. Today we will work on our projects and prepare for comprehensive QC. 
+
 Friday
