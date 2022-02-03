@@ -36,4 +36,6 @@ TWain Toussaint- Yesterday learned more JavaScript. Today would be more project-
 
 Thursday
 
+Michael Lee - Yesterday, kept working on project. Only thing left to incorporate is manager functions and searches. Should be able to deliver a functioning MVP with decent flow. Today will make sure that gets done. Hopefully with no roadblocks.
+
 Friday
