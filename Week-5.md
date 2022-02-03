@@ -38,4 +38,6 @@ Thursday
 
 Michael Lee - Yesterday, kept working on project. Only thing left to incorporate is manager functions and searches. Should be able to deliver a functioning MVP with decent flow. Today will make sure that gets done. Hopefully with no roadblocks.
 
+Joshua Cho - Yesterday worked on project and learned last bits of info for implementing JS to the project. Will be working more on the project today with some review for Cumulative QC today. Roadblocks- Finishing my project on time!
+
 Friday
