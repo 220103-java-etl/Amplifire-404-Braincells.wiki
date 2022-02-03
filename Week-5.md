@@ -42,4 +42,6 @@ Joshua Cho - Yesterday worked on project and learned last bits of info for imple
 
 Colleen Lynch- Yesterday we learned about JS concepts, including promises. I worked on my project, working through issues that arose. Today we will work on our projects and prepare for comprehensive QC. 
 
+Twain Toussaint- Learned more about JavaScript yesterday and worked on the projet. Today will be having Cumulative QC. No roadblocks.
+
 Friday
