@@ -6,7 +6,7 @@ Joshua Cho - Today will learn advanced Java topics and will work on practicing c
 
 Colleen Lynch- Friday we presented project one, and completed a comprehensive quiz. Today we will start to learn advanced Java concepts. 
 
-Twain Toussaint- TOday would be learning advanced Java. Did minor studying over the weekend. No roadblocks.
+Twain Toussaint- Today would be learning advanced Java. Did minor studying over the weekend. No roadblocks.
 
 Tuesday-
 
