@@ -8,6 +8,8 @@ Colleen Lynch- Friday we presented project one, and completed a comprehensive qu
 
 Twain Toussaint- Today would be learning advanced Java. Did minor studying over the weekend. No roadblocks.
 
+Michael Lee - Over the weekend I recharged batteries so that this week I can focus on learning new java concepts and also solidify old ones. Will keep practicing some code and exploring some JavaScript. No roadblocks.
+
 Tuesday-
 
 Wednesday-
