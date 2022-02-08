@@ -17,6 +17,8 @@ Colleen Lynch- Yesterday we learned about Threads, and I continued work on my pr
 Jacob Ramsey- Yesterday worked on portfolio some, learned about Java threads, studied some of the concepts from yesterday, worked on codechademy during free time to become better at J.S. Today- meet with potential client, learn more about Selenium and Web Drivers. Roadblocks-none so far
 
 Joshua Cho- Learned about Threads yesterday and did some review here and there. Today will learn about Selenium and meet with Accenture staff. No roadblocks at the moment but should make sure to keep up with studies.
+
+Twain Toussaint- Yesterday we learned threads. OI also added some html to my project. Today will be about web drivers. No roadblocks.
  
 Wednesday-
 
