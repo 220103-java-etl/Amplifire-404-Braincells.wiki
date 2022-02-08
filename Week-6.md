@@ -12,6 +12,8 @@ Michael Lee - Over the weekend I recharged batteries so that this week I can foc
 
 Tuesday-
 
+Colleen Lynch- Yesterday we learned about Threads, and I continued work on my project. Today we are going to review selenium and meet with AFS. 
+
 Wednesday-
 
 Thursday-
