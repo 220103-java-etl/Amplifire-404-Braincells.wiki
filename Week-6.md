@@ -32,6 +32,8 @@ Joshua Cho - Yesterday we learned about Selenium and met with Accenture staff an
 
 Michael Lee - Yesterday, we went over cucumber and conducted an example project. Today we will be building on that example and introducing project 2. Look to finish the rest of the things left for project 1 today as so to not worry about it for the rest of the week. Roadblocks - Maintaining motivation.
 
+Twain Toussaint- Did Some code practicing and more html for project 1. Today would go over project two. No roadblocks.
+
 Thursday-
 
 Friday-
