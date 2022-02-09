@@ -22,6 +22,8 @@ Twain Toussaint- Yesterday we learned threads. OI also added some html to my pro
  
 Wednesday-
 
+Colleen Lynch- Yesterday we learned about Selenium, Cucumber and Gherkin. Today we are going to learn about project 2, key strokes and key characters. I continued work on my project 1. 
+
 Thursday-
 
 Friday-
