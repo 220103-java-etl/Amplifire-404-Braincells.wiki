@@ -25,6 +25,9 @@ Wednesday-
 Colleen Lynch- Yesterday we learned about Selenium, Cucumber and Gherkin. Today we are going to learn about project 2, key strokes and key characters. I continued work on my project 1. 
 
 Jacob Ramsey-Yesterday-worked with cucumber, Web Driver(Selenium), learned core concepts to behavior driven development. Today- Learn about project 2 and get a deeper understanding of behavior driven development. Roadblocks-none so far
+
+Joshua Cho - Yesterday we learned about Selenium and met with Accenture staff and received briefing about their company. Today will start by being introduced to project 2 and will learn more about Gherkin and cucumber. No roadblocks at the moment.
+
 Thursday-
 
 Friday-
