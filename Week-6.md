@@ -19,6 +19,8 @@ Jacob Ramsey- Yesterday worked on portfolio some, learned about Java threads, st
 Joshua Cho- Learned about Threads yesterday and did some review here and there. Today will learn about Selenium and meet with Accenture staff. No roadblocks at the moment but should make sure to keep up with studies.
 
 Twain Toussaint- Yesterday we learned threads. OI also added some html to my project. Today will be about web drivers. No roadblocks.
+
+Michael Lee - Yesterday we went over threads and I had a very productive one on one with Dan to point me in the right direction in terms of finishing project 1. I worked on a lot of debugging on the back end for the rest of the day. Today we will be learning about cucumber and how it is incorporated to automate websites. Roadblocks - nothing I can't find the answer to so far.
  
 Wednesday-
 
@@ -27,6 +29,8 @@ Colleen Lynch- Yesterday we learned about Selenium, Cucumber and Gherkin. Today 
 Jacob Ramsey-Yesterday-worked with cucumber, Web Driver(Selenium), learned core concepts to behavior driven development. Today- Learn about project 2 and get a deeper understanding of behavior driven development. Roadblocks-none so far
 
 Joshua Cho - Yesterday we learned about Selenium and met with Accenture staff and received briefing about their company. Today will start by being introduced to project 2 and will learn more about Gherkin and cucumber. No roadblocks at the moment.
+
+Michael Lee - Yesterday, we went over cucumber and conducted an example project. Today we will be building on that example and introducing project 2. Look to finish the rest of the things left for project 1 today as so to not worry about it for the rest of the week. Roadblocks - Maintaining motivation.
 
 Thursday-
 
