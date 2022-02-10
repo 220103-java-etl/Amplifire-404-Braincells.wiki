@@ -38,6 +38,8 @@ Thursday-
 
 Colleen Lynch- Yesterday we learned about project 2, key strokes and key characters. I continued work on my project 1. Today we will learn about hibernate. 
 
-Jacob Ramsey-Yesterday- Learn about project 2 and get a deeper understanding of behavior driven development, learned better techniques on Selenium structures and waiting techniques. Today take a QC, learn about hibernate for JDBC.  Roadblocks-none so far
+Jacob Ramsey-Yesterday- Learn about project 2 and get a deeper understanding of behavior driven development, learned better techniques on Selenium structures and waiting techniques. Today take a QC, learn about hibernate for JDBC.  Roadblocks-none so far.
+
+Twain Toussaint- Updated my project 1 database. Today will be learning selenium. No roadblocks. 
 
 Friday-
