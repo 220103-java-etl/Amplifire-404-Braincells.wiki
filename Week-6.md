@@ -36,4 +36,6 @@ Twain Toussaint- Did Some code practicing and more html for project 1. Today wou
 
 Thursday-
 
+Colleen Lynch- Yesterday we learned about project 2, key strokes and key characters. I continued work on my project 1. Today we will learn about hibernate. 
+
 Friday-
