@@ -49,3 +49,5 @@ Friday-
 Joshua Cho -Learned about Hibernate and went through QC yesterday. Today will learn a bit more about Hibernate and having a short day today. No roadblocks at the moment.
 
 Colleen Lynch- Yesterday we learned about hibernate. I continued work on my project 1. Today we will learn more about hibernate. 
+
+Jacob Ramsey- Yesterday- Learned more Hibernate core concepts and performed a QC. Today learn more Hibernate concepts, create more flash cards if needed. Roadblocks-none
