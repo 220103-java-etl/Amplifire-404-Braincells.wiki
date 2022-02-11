@@ -45,3 +45,5 @@ Twain Toussaint- Updated my project 1 database. Today will be learning selenium.
 Joshua Cho - Yesterday learned more about project 2 and about Selenium. Today will be learning about hibernate and do a QC to end the day. No roadblocks at the moment. 
 
 Friday-
+
+Joshua Cho -Learned about Hibernate and went through QC yesterday. Today will learn a bit more about Hibernate and having a short day today. No roadblocks at the moment.
