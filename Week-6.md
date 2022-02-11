@@ -44,6 +44,8 @@ Twain Toussaint- Updated my project 1 database. Today will be learning selenium.
 
 Joshua Cho - Yesterday learned more about project 2 and about Selenium. Today will be learning about hibernate and do a QC to end the day. No roadblocks at the moment. 
 
+Michael Lee - Yesterday we learned more about Project 2 and what it entails. Put some more time into my project extension as now all major parts are working and the only thing left is generating tables in DOM. Looking forward to next week when we start implementing new concepts and begin working towards project 2.
+
 Friday-
 
 Joshua Cho -Learned about Hibernate and went through QC yesterday. Today will learn a bit more about Hibernate and having a short day today. No roadblocks at the moment.
@@ -53,3 +55,5 @@ Colleen Lynch- Yesterday we learned about hibernate. I continued work on my proj
 Jacob Ramsey- Yesterday- Learned more Hibernate core concepts and performed a QC. Today learn more Hibernate concepts, create more flash cards if needed. Roadblocks-none
 
 Twain Toussaint- Yesterday did some minor touch-ups on my HTML and java code. Today would be presenting p1. No roadblocks.
+
+Michael Lee - Yesterday we began learning hibernate and how to implement it into our LibraryApp. Today we will be doing some implementation while also doing project 1 extension presentations. I finished all the requirements of my project yesterday and should be all good to go in that front. NO roadblocks after this week, finally all caught up and ready to start on project 2.
