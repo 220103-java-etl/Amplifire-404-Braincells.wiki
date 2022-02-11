@@ -47,3 +47,5 @@ Joshua Cho - Yesterday learned more about project 2 and about Selenium. Today wi
 Friday-
 
 Joshua Cho -Learned about Hibernate and went through QC yesterday. Today will learn a bit more about Hibernate and having a short day today. No roadblocks at the moment.
+
+Colleen Lynch- Yesterday we learned about hibernate. I continued work on my project 1. Today we will learn more about hibernate. 
