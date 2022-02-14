@@ -7,3 +7,5 @@ Jacob Ramsey- Friday studied some and learned about the criteria interface. Toda
 Twain Toussaint - Friday I presented my p1. Yesterday I practice my Java code. Today would be taking week 6 quiz. No roadblocks
 
 Joshua Cho -Friday Learned about Criteria. Today taking a quiz and doing 1-on-1 with Dan. No Roadblocks at the moment.
+
+Michael Lee - Friday we learned about the last of hibernate and the criteria API. I also presented my finished P1. Today we got an introduction to Spring and took our weekly quiz. No roadblocks.
