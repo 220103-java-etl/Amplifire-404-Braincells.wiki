@@ -13,3 +13,5 @@ Michael Lee - Friday we learned about the last of hibernate and the criteria API
 Tuesday:
 
 Jacob Ramsey- Yesterday learned about the spring framework. Performed a one on one. Studied some independently. Today continue with spring, prepare for QC and possible work on a assignment for practice. Roadblocks- none
+
+Colleen Lynch- Yesterday we started to learning about spring, containers, beans, scopes. Today we will learn more spring, AOP, stereotypes, points. No current barriers.  
