@@ -12,4 +12,4 @@ Michael Lee - Friday we learned about the last of hibernate and the criteria API
 
 Tuesday:
 
-Jacob Ramsey- Yesterday learned about the spring framework. Performed a one on one. Studied some independently. Today countinue with spring, prepare for QC and possible work on a assignment for practice. Roadblocks- none
+Jacob Ramsey- Yesterday learned about the spring framework. Performed a one on one. Studied some independently. Today continue with spring, prepare for QC and possible work on a assignment for practice. Roadblocks- none
