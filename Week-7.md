@@ -17,3 +17,5 @@ Jacob Ramsey- Yesterday learned about the spring framework. Performed a one on o
 Colleen Lynch- Yesterday we started to learning about spring, containers, beans, scopes. Today we will learn more spring, AOP, stereotypes, points. No current barriers.  
 
 Joshua Cho - Yesterday was introduced to spring and bean. Today will learn more about bean and spring. No Roadblocks at the moment.
+
+Twain Toussaint - Yesterday I did my 1 on 1 interview and learn some spring. Today we will be learning more about spring and some of bean. No roadblocks.
