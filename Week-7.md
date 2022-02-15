@@ -9,3 +9,7 @@ Twain Toussaint - Friday I presented my p1. Yesterday I practice my Java code. T
 Joshua Cho -Friday Learned about Criteria. Today taking a quiz and doing 1-on-1 with Dan. No Roadblocks at the moment.
 
 Michael Lee - Friday we learned about the last of hibernate and the criteria API. I also presented my finished P1. Today we got an introduction to Spring and took our weekly quiz. No roadblocks.
+
+Tuesday:
+
+Jacob Ramsey- Yesterday learned about the spring framework. Performed a one on one. Studied some independently. Today countinue with spring, prepare for QC and possible work on a assignment for practice. Roadblocks- none
