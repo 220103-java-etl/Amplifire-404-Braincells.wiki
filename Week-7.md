@@ -23,3 +23,5 @@ Twain Toussaint - Yesterday I did my 1 on 1 interview and learn some spring. Tod
 Wednesday:
 
 Jacob Ramsey- Yesterday- Learned Spring Core, studied, did some exercises with spring. Today- Learn more about spring, perform QC. Roadblocks-none.
+
+Joshua Cho - Yesterday Learned more about bean and Spring. Today will learn about spring core and do weekly QCs. No Roadblocks at the moment.
