@@ -25,3 +25,5 @@ Wednesday:
 Jacob Ramsey- Yesterday- Learned Spring Core, studied, did some exercises with spring. Today- Learn more about spring, perform QC. Roadblocks-none.
 
 Joshua Cho - Yesterday Learned more about bean and Spring. Today will learn about spring core and do weekly QCs. No Roadblocks at the moment.
+
+Colleen Lynch- Yesterday we started to learning about spring stereotypes, application context, annotations, and injection. Today we will learn about spring boot. No current road blocks. 
