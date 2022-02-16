@@ -19,3 +19,7 @@ Colleen Lynch- Yesterday we started to learning about spring, containers, beans,
 Joshua Cho - Yesterday was introduced to spring and bean. Today will learn more about bean and spring. No Roadblocks at the moment.
 
 Twain Toussaint - Yesterday I did my 1 on 1 interview and learn some spring. Today we will be learning more about spring and some of bean. No roadblocks.
+
+Wednesday:
+
+Jacob Ramsey- Yesterday- Learned Spring Core, studied, did some exercises with spring. Today- Learn more about spring, perform QC. Roadblocks-none.
