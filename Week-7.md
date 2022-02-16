@@ -20,6 +20,8 @@ Joshua Cho - Yesterday was introduced to spring and bean. Today will learn more 
 
 Twain Toussaint - Yesterday I did my 1 on 1 interview and learn some spring. Today we will be learning more about spring and some of bean. No roadblocks.
 
+Michael Lee - yesterday we began learning Spring and conducted my 1on1 with Dan. Today we will just be building on our understanding of spring. Do plan on catching up with a lot of notes and prepping for Wednesday QC because I feel unorganized and a little scattered. Hopefully these roadblocks get more manageable with some study time.
+
 Wednesday:
 
 Jacob Ramsey- Yesterday- Learned Spring Core, studied, did some exercises with spring. Today- Learn more about spring, perform QC. Roadblocks-none.
@@ -27,3 +29,5 @@ Jacob Ramsey- Yesterday- Learned Spring Core, studied, did some exercises with s
 Joshua Cho - Yesterday Learned more about bean and Spring. Today will learn about spring core and do weekly QCs. No Roadblocks at the moment.
 
 Colleen Lynch- Yesterday we started to learning about spring stereotypes, application context, annotations, and injection. Today we will learn about spring boot. No current road blocks. 
+
+Michael Lee - Yesterday we built upon our basic Spring concepts and was able to get caught up on Monday's video and some hibernate from last week. Prepping for QC and notes was a lot of what I did yesterday. Hopefully, switching trainers in the middle of Spring does not lead to any future roadblocks.
