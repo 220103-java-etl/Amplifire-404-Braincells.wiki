@@ -33,3 +33,7 @@ Colleen Lynch- Yesterday we started to learning about spring stereotypes, applic
 Michael Lee - Yesterday we built upon our basic Spring concepts and was able to get caught up on Monday's video and some hibernate from last week. Prepping for QC and notes was a lot of what I did yesterday. Hopefully, switching trainers in the middle of Spring does not lead to any future roadblocks.
 
 Twain Toussaint - Learned more spring concepts. Learning Spring boot today and doing QC. NO roadblocks.
+
+Thursday:
+
+Jacob Ramsey- Yesterday - learned Spring MVC, performed a QC, learned about some stereotypes. Today - Learn about Spring Boot, touch on what to expect with P2. Roadblocks-none
