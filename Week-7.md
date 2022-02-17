@@ -38,4 +38,4 @@ Thursday:
 
 Jacob Ramsey- Yesterday - learned Spring MVC, performed a QC, learned about some stereotypes. Today - Learn about Spring Boot, touch on what to expect with P2. Roadblocks-none
 
-Colleen Lynch- Yesterday we learned about spring mvc, more about stereotypes, and lombaks. Today we will learn about spring boot, and talk more about project 2. No current roadblocks.  
+Joshua Cho - Yesterday started learning about spring core and did QC. Today will be learning more about spring core and other related topics, will learn more about project 2 today as well. No Roadblocks at the moment.
