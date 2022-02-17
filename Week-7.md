@@ -37,3 +37,5 @@ Twain Toussaint - Learned more spring concepts. Learning Spring boot today and d
 Thursday:
 
 Jacob Ramsey- Yesterday - learned Spring MVC, performed a QC, learned about some stereotypes. Today - Learn about Spring Boot, touch on what to expect with P2. Roadblocks-none
+
+Colleen Lynch- Yesterday we learned about spring mvc, more about stereotypes, and lombaks. Today we will learn about spring boot, and talk more about project 2. No current roadblocks.  
