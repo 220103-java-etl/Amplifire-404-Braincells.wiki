@@ -42,6 +42,8 @@ Joshua Cho - Yesterday started learning about spring core and did QC. Today will
 
 Twain Toussaint - Learned Spring core yesterday. Today will touch on Spring boot and what to expect with p2. No roadblocks.
 
+Michael Lee - Yesterday we learned about Spring Core and Spring MVC with Kevin Childs. We conducted QC in the middle of the day and then finished a basic application. Today we will build upon that learning with Spring Boot and beginning progress in P2. No Roadblocks.
+
 Friday:
 
 Colleen Lynch- Yesterday we learned about spring boot. Today we will learn about spring AOP. No current roadblocks.
@@ -51,3 +53,5 @@ Jacob Ramsey - Yesterday - Worked with Spring Boot, studied some concepts, talke
 Joshua Cho - Yesterday worked with Spring boot and did some discussion about project 2. Today will learn more about Spring modules and will work more on project 2. No roadblocks at the moment.
 
 Twain Toussaint - Learned spring boot yesterday. Today would be learning spring modules. No roadblocks.
+
+Michael Lee - Yesterday we learned about spring boot and performed a group activity helping everybody set their stuff up. Continued with our LibraryApp demo, only roadblocks is certain things we will iron out over the weekend such as setting up the gitHub and having access to a mutual DB.
