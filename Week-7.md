@@ -47,3 +47,5 @@ Friday:
 Colleen Lynch- Yesterday we learned about spring boot. Today we will learn about spring AOP. No current roadblocks.
 
 Jacob Ramsey - Yesterday - Worked with Spring Boot, studied some concepts, talked about P2. Today - learn another Spring module. Refine CSV data for the other team, possible create a team repo. Roadblocks-none
+
+Joshua Cho - Yesterday worked with Spring boot and did some discussion about project 2. Today will learn more about Spring modules and will work more on project 2. No roadblocks at the moment.
