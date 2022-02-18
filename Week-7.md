@@ -44,4 +44,6 @@ Twain Toussaint - Learned Spring core yesterday. Today will touch on Spring boot
 
 Friday:
 
-Colleen Lynch- Yesterday we learned about spring boot. Today we will learn about spring AOP. No current roadblocks.  
+Colleen Lynch- Yesterday we learned about spring boot. Today we will learn about spring AOP. No current roadblocks.
+
+Jacob Ramsey - Yesterday - Worked with Spring Boot, studied some concepts, talked about P2. Today - learn another Spring module. Refine CSV data for the other team, possible create a team repo. Roadblocks-none
