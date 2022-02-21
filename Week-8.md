@@ -2,6 +2,8 @@ Monday
 
 Joshua Cho -Worked a bit on the project over the weekend. Today will be taking a quiz and performing one-on-ones. No roadblocks at the moment.
 
+Twain Toussaint- Yesterday I worked on the login and register page for p2. Today will be 1 on 1 focused. Also would be trying to get more of the front end functionality to work. No roadblocks.
+
 Tuesday
 
 Wednesday
