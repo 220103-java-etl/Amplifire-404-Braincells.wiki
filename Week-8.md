@@ -4,6 +4,8 @@ Joshua Cho -Worked a bit on the project over the weekend. Today will be taking a
 
 Twain Toussaint- Yesterday I worked on the login and register page for p2. Today will be 1 on 1 focused. Also would be trying to get more of the front end functionality to work. No roadblocks.
 
+Jacob Ramsey- Saturday- worked with team on starting the project, created a login, registration and user endpoints. Today- Perform a quiz, Do a one on one, and work on project/qc studying
+
 Tuesday
 
 Wednesday
