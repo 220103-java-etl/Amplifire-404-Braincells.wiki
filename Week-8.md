@@ -6,4 +6,4 @@ Wednesday
 
 Thursday
 
-Friay
+Friday
