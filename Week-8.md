@@ -6,6 +6,8 @@ Twain Toussaint- Yesterday I worked on the login and register page for p2. Today
 
 Jacob Ramsey- Saturday- worked with team on starting the project, created a login, registration and user endpoints. Today- Perform a quiz, Do a one on one, and work on project/qc studying
 
+Colleen Lynch- This weekend we started discussion about project two plan. Today we will have 1:1 and time to work further on project 2. No current roadblocks.
+
 Tuesday
 
 Colleen Lynch- Yesterday we had 1:1, and worked on project two. Today we will learn about ETL. No current roadblocks.
