@@ -16,6 +16,8 @@ Jacob Ramsey- Yesterday worked on some models and a few controller, service, and
 
 Joshua Cho- Had 1-on-1s yesterday and worked on project 2. Will learn about ETL and Enterprise data. No roadblocks at the moment.
 
+Twain Toussaint- Yesterday I Studied for today's QC. Today would be learning about ETL and I would be adding more to the front end of p2. No roadblocks.
+
 Wednesday
 
 Thursday
