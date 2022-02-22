@@ -12,8 +12,9 @@ Tuesday
 
 Colleen Lynch- Yesterday we had 1:1, and worked on project two. Today we will learn about ETL. No current roadblocks.
 
-
 Jacob Ramsey- Yesterday worked on some models and a few controller, service, and repo classes. Performed a one on one and a quiz. Today work on P2 some more, study core concepts learned today. Roadblocks-none
+
+Joshua Cho- Had 1-on-1s yesterday and worked on project 2. Will learn about ETL and Enterprise data. No roadblocks at the moment.
 
 Wednesday
 
