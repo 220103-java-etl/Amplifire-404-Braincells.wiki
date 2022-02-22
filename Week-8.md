@@ -8,6 +8,8 @@ Jacob Ramsey- Saturday- worked with team on starting the project, created a logi
 
 Tuesday
 
+Colleen Lynch- Yesterday we had 1:1, and worked on project two. Today we will learn about ETL. No current roadblocks.
+
 Wednesday
 
 Thursday
