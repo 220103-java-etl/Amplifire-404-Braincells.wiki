@@ -20,6 +20,8 @@ Twain Toussaint- Yesterday I Studied for today's QC. Today would be learning abo
 
 Wednesday
 
+Colleen Lynch- Yesterday we learned about BI and ETL. Today we will have time to work on a task and time to work further on project 2. No current roadblocks.
+
 Thursday
 
 Friday
