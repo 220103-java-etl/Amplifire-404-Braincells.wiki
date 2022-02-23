@@ -22,6 +22,7 @@ Wednesday
 
 Colleen Lynch- Yesterday we learned about BI and ETL. Today we will have time to work on a task and time to work further on project 2. No current roadblocks.
 
+Jacob Ramsey- Yesterday- Learned some core concepts, talked about project structure. Today- learn about plot J.S, do some tasks. Roadblocks-none
 Thursday
 
 Friday
