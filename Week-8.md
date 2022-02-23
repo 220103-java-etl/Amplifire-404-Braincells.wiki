@@ -25,4 +25,6 @@ Colleen Lynch- Yesterday we learned about BI and ETL. Today we will have time to
 Jacob Ramsey- Yesterday- Learned some core concepts, talked about project structure. Today- learn about plot J.S, do some tasks. Roadblocks-none
 Thursday
 
+Twain Toussaint- Yesterday I redid the HTML groundwork for the login and register page. Today I'll be editing the labels and style them. No roadblocks.
+
 Friday
