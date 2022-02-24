@@ -33,4 +33,6 @@ Thursday
 
 Colleen Lynch- Yesterday we taught ourselves utilities in jschart and talen. Today we will learn more about talen and how to use it in our projects. No current roadblocks.
 
+Joshua Cho- Yesterday Worked on P2 and learned a bit more JS. Today will learn about Data mining and work more on project 2 during free time. No roadblocks at this time.
+
 Friday
