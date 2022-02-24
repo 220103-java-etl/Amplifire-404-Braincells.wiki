@@ -35,4 +35,7 @@ Colleen Lynch- Yesterday we taught ourselves utilities in jschart and talen. Tod
 
 Joshua Cho- Yesterday Worked on P2 and learned a bit more JS. Today will learn about Data mining and work more on project 2 during free time. No roadblocks at this time.
 
+
+Jacob Ramsey- Yesterday worked configuring plot J.S., worked with Talend, and independently studied it. Today learn more about relocation and Talend. Roadblocks-none.
+
 Friday
