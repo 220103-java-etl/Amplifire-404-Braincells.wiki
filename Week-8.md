@@ -29,4 +29,6 @@ Thursday
 
 Twain Toussaint- Yesterday I redid the HTML groundwork for the login and register page. Today I'll be editing the labels and style them. No roadblocks.
 
+Thursday
+
 Friday
