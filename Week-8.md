@@ -31,4 +31,6 @@ Twain Toussaint- Yesterday I redid the HTML groundwork for the login and registe
 
 Thursday
 
+Colleen Lynch- Yesterday we taught ourselves utilities in jschart and talen. Today we will learn more about talen and how to use it in our projects. No current roadblocks.
+
 Friday
