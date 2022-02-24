@@ -20,6 +20,8 @@ Twain Toussaint- Yesterday I Studied for today's QC. Today would be learning abo
 
 Wednesday
 
+Joshua Cho - Yesterday learned about ETL. Today worked on JS and more project 2. No Roadblocks at the moment.
+
 Colleen Lynch- Yesterday we learned about BI and ETL. Today we will have time to work on a task and time to work further on project 2. No current roadblocks.
 
 Jacob Ramsey- Yesterday- Learned some core concepts, talked about project structure. Today- learn about plot J.S, do some tasks. Roadblocks-none
