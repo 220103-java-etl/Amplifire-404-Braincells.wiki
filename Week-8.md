@@ -40,4 +40,6 @@ Jacob Ramsey- Yesterday worked configuring plot J.S., worked with Talend, and in
 
 Friday
 
+Jacob Ramsey- Yesterday worked on project some, worked with Talend, studied ETL concepts. Today- do more project work, learn more about ETL through Talend. Roadblock-none
+
 Colleen Lynch- Yesterday we learned more about talend and how to use it in our projects. Today we will learn further tools in talent for data cleaning. No current roadblocks.
