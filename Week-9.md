@@ -6,6 +6,8 @@ Jacob Ramsey-Over the weekend worked on the project. Today- Learn about testing 
 
 Twain Toussaint- Studied over the weekend. Today would learn more testing methods and work on project. No roadblocks.
 
+Joshua Cho -Learned ETL concepts on Friday. Today will take quiz and lean about testing. Will also attend extra training today. Roadblocks- making time to study more.
+
 Tuesday
 Wednesday
 Thursday
