@@ -9,6 +9,8 @@ Twain Toussaint- Studied over the weekend. Today would learn more testing method
 Joshua Cho -Learned ETL concepts on Friday. Today will take quiz and lean about testing. Will also attend extra training today. Roadblocks- making time to study more.
 
 Tuesday
+
+Twain Toussaint- YEsterday I learned new interview techniques. Today I'll be studying for QC and learning more about testing. No roadblocks.
 Wednesday
 Thursday
 Friday
