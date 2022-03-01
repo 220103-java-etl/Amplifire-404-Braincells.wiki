@@ -10,6 +10,8 @@ Joshua Cho -Learned ETL concepts on Friday. Today will take quiz and lean about 
 
 Tuesday
 
+Jacob Ramsey- Yesterday worked on getting more clean data through Talend for Q1 and Q2, showed teammates my code for charts so they can implement them. Today- learn more about ETL testing, collaborate with teammates on project. Roadblocks-none.
+
 Twain Toussaint- YEsterday I learned new interview techniques. Today I'll be studying for QC and learning more about testing. No roadblocks.
 
 Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about testing in general and work on project 2. Sending time working on project 2. No current roadblocks.
