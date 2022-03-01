@@ -14,6 +14,8 @@ Twain Toussaint- YEsterday I learned new interview techniques. Today I'll be stu
 
 Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about testing in general and work on project 2. Sending time working on project 2. No current roadblocks.
 
+Joshua Cho- Yesterday learned more about how to handle interviews better and learned about ETL Testing. Today will learn more about testing and work on P2 while preparing for QC. Minor Roadblock is trying to make more time to study.
+
 Wednesday
 Thursday
 Friday
