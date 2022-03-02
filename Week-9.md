@@ -19,5 +19,9 @@ Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about
 Joshua Cho- Yesterday learned more about how to handle interviews better and learned about ETL Testing. Today will learn more about testing and work on P2 while preparing for QC. Minor Roadblock is trying to make more time to study.
 
 Wednesday
+
+Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about dev ops and work on project 2. Spending time working on project 2, questions 1-3 answered, need to work on question 4. No current roadblocks.
+
+
 Thursday
 Friday
