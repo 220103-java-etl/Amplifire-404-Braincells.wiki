@@ -24,6 +24,7 @@ Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about
 
 Twain Toussaint- Yesterday did some reviews based on QC feedback. Today would be learning about dev ops. No roadblocks.
 
+Joshua Cho - Learned about ETL Yesterday. Will learn more ETL testing and general testing and spend more time on project 2 today. No roadblocks
 
 Thursday
 
@@ -31,5 +32,6 @@ Colleen Lynch- Yesterday we learned about dev ops and worked on project 2. Today
 
 Twain Toussaint- Yesterday finally got the redirect of user login to work. Today going to get the redirection to work more percise. also reviewing for 1on1. No roadblocks.
 
+Joshua Cho- Learned about Testing yesterday and worked on P2. Today will do 1-on-1s and finish work on p2. No Roadblocks.
 
 Friday
