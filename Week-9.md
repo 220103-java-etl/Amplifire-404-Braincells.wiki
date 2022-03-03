@@ -24,4 +24,8 @@ Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about
 
 
 Thursday
+
+Colleen Lynch- Yesterday we learned about dev ops and worked on project 2. Today we will have 1:1 and work with the team to bring the project together. No current roadblocks.
+
+
 Friday
