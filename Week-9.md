@@ -22,6 +22,8 @@ Wednesday
 
 Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about dev ops and work on project 2. Spending time working on project 2, questions 1-3 answered, need to work on question 4. No current roadblocks.
 
+Twain Toussaint- Yesterday did some reviews based on QC feedback. Today would be learning about dev ops. No roadblocks.
+
 
 Thursday
 
