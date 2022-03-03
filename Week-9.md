@@ -20,6 +20,8 @@ Joshua Cho- Yesterday learned more about how to handle interviews better and lea
 
 Wednesday
 
+Jacob Ramsey- Yesterday learned about testing. Today spend time to work on P2. Roadblocks-none
+
 Colleen Lynch- Yesterday we learned about ETL testing. Today we will learn about dev ops and work on project 2. Spending time working on project 2, questions 1-3 answered, need to work on question 4. No current roadblocks.
 
 Twain Toussaint- Yesterday did some reviews based on QC feedback. Today would be learning about dev ops. No roadblocks.
@@ -27,6 +29,8 @@ Twain Toussaint- Yesterday did some reviews based on QC feedback. Today would be
 Joshua Cho - Learned about ETL Yesterday. Will learn more ETL testing and general testing and spend more time on project 2 today. No roadblocks
 
 Thursday
+
+Jacob Ramsey-Yesterday worked on P2 got it almost wrapped up. Today finish P2 and practice presenting with our team. Roadblocks none.
 
 Colleen Lynch- Yesterday we learned about dev ops and worked on project 2. Today we will have 1:1 and work with the team to bring the project together. No current roadblocks.
 
