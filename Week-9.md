@@ -29,5 +29,7 @@ Thursday
 
 Colleen Lynch- Yesterday we learned about dev ops and worked on project 2. Today we will have 1:1 and work with the team to bring the project together. No current roadblocks.
 
+Twain Toussaint- Yesterday finally got the redirect of user login to work. Today going to get the redirection to work more percise. also reviewing for 1on1. No roadblocks.
+
 
 Friday
