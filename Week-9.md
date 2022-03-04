@@ -41,3 +41,5 @@ Joshua Cho- Learned about Testing yesterday and worked on P2. Today will do 1-on
 Friday
 
 Twain Toussaint- Rehearsed the presentation with the team yesterday. Today is p2 presentation. no roadblocks.
+
+Colleen Lynch Yesterday we wrapped up work on our P2 and had 1:1. Today we present, and I will continue work to study for the comprehensive quiz. No current road blocks. 
