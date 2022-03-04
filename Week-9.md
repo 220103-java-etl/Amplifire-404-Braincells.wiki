@@ -39,3 +39,5 @@ Twain Toussaint- Yesterday finally got the redirect of user login to work. Today
 Joshua Cho- Learned about Testing yesterday and worked on P2. Today will do 1-on-1s and finish work on p2. No Roadblocks.
 
 Friday
+
+Twain Toussaint- Rehearsed the presentation with the team yesterday. Today is p2 presentation. no roadblocks.
