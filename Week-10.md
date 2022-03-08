@@ -6,6 +6,7 @@ Joshua Cho- Working on P3 today. No Roadblocks
 
 Tuesday-
 
+Joshua Cho- More work on P3 today, also taking Quiz. No roadblocks.
 
 Wednesday-
 Thursday-
